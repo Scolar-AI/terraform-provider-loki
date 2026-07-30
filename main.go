@@ -19,6 +19,6 @@ func main() {
 	flag.BoolVar(&debugMode, "debug", false, "set to true to run the provider with support for debuggers like delve")
 	flag.Parse()
 
-	opts := &plugin.ServeOpts{ProviderFunc: loki.Provider(version), Debug: debugMode, ProviderAddr: "registry.terraform.io/fgouteroux/loki"}
+	opts := &plugin.ServeOpts{ProviderFunc: loki.Provider(version), Debug: debugMode, ProviderAddr: "registry.terraform.io/scolar-ai/loki"}
 	plugin.Serve(opts)
 }
